@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet - Depositar</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body class="bg-black">
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+  <div class="card shadow-lg" style="width: 100%; max-width: 400px;">
+    <div class="card-body p-5 text-center">
+      
+      <h2 class="mb-4">Depositar</h2>
+      
+      <form id="depositForm">
+  <div class="mb-4 text-start">
+    <label for="depositAmount" class="form-label text-secondary">Monto a depositar:</label>
+    <div class="input-group">
+      <span class="input-group-text bg-primary text-white border-primary">CLP</span>
+      <input type="number" class="form-control form-control-lg" id="depositAmount" placeholder="5000" min="5000" step="0.01" required>
+    </div>
+    <div id="depositHelp" class="form-text">Monto mínimo de depósito: CLP 5000</div>
+  </div>
+
+  <div class="d-grid gap-2">
+    <button type="submit" id="btnConfirmarDeposito" class="btn btn-primary btn-lg shadow-sm">
+      Confirmar Depósito
+    </button>
+    <a href="menu.html" class="btn btn-outline-secondary">Volver a menu principal</a>
+  </div>
+</form>
+
+<div id="successMessage" class="alert alert-success mt-3 shadow-sm" role="alert" style="display: none;">
+  <i class="bi bi-check-circle-fill me-2"></i> 
+  <span>¡Depósito realizado con éxito!</span>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/wallet.js"></script>
+
+
+</body>
+</html>
